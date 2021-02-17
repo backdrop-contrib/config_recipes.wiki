@@ -8,5 +8,9 @@ Keep the following items in mind. There is currently no tool or clean way to exp
 
 Any files that have changed will be problematic, because our current process for importing recipes does not allow for updating existing config. Ideally, your recipe will consist entirely of new config files. 
 
-At this time, config recipes should NOT include existing fields. Our current tool "Config Batch Import" does not support the import of config files that already exist. 
+**Do not use existing fields for views.**
+
+At this time, config recipes should NOT include existing fields (or any config files that already exist). Our current tool "Config Batch Import" does not support the import of config files that already exist. 
+
+Do not use the existing Body field for config recipes. You should make your own new and unique field to use instead of the default body field. 
 
