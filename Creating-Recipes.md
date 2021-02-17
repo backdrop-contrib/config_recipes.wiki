@@ -14,3 +14,39 @@ At this time, config recipes should NOT include existing fields (or any config f
 
 Do not use the existing Body field for config recipes. You should make your own new and unique field to use instead of the default body field. 
 
+# Submitting your config recipe
+
+The best tool we have at the moment for reading config recipes is [Config Batch Upload](https://github.com/backdrop-contrib/config_batch_upload) which requires that recipes meet the following criteria:
+
+1) They are stored in .tar file (must be .tar). 
+2) All of the config recipes are included together in the .tar file without a parent directory
+
+This command should work to create a tar file with all the necessary config files and without the parent directory. 
+
+`cd config-directory/ && tar -zcvf ../config-recipe.tar . && cd -`
+
+`config-directory` is the directory containing the files you wish to bundle. `config-recipe` is the name of your .tar file. 
+
+# File Structure and Contents of Config Recipe
+
+If you are submitting your config recipes for inclusion in this library, it should include a readme.txt file that lists all the included config files AND any module dependencies. It should include each config file independently and a tar file with all of them combined. 
+
+## File structure 
+
+Example:
+
+[Locations](https://github.com/backdrop-contrib/config_recipes/tree/1.x-1.x/Locations)
+
+* readme-locations.txt
+* field.field.field_location_address.json
+* field.field.field_location_geofield.json
+* field.instance.node.location.body.json
+* field.instance.node.location.field_location_address.json
+* field.instance.node.location.field_location_geofield.json
+* node.type.location.json
+* views.view.locations.json
+* location.tar
+
+
+
+
